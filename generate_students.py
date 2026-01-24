@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Student Dataset Generator
-Generates a CSV file with 3000 randomly generated student records.
+Generates a CSV file with 100000 randomly generated student records.
 """
 
 import random
@@ -124,8 +124,8 @@ def generate_dataset():
     # Output CSV header
     write_csv_header()
     
-    # Generate 3000 student records with sequential indices from 1 to 3000
-    for index in range(1, 3001):
+    # Generate 100000 student records with sequential indices from 1 to 100000
+    for index in range(1, 100001):
         # Generate student name
         name = generate_indian_name()
         
